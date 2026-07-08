@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.mp4
+.git/
+.gitignore
+tests/
+data/sample_images/
+README.md
+process_video_cli.py
+requirements.txt

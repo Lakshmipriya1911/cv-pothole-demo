@@ -1,0 +1,10 @@
+# Core dependencies only -- classical CV detector + web app.
+# This is what the Docker image installs: keeps the image small and the
+# build fast. YOLO (ultralytics + torch) is deliberately left out here --
+# those are large (~2GB with torch) and only needed for --detector yolo,
+# which isn't the tested/default path. Add them to a separate image layer
+# if you need the YOLO path in a container.
+opencv-python-headless>=4.8
+numpy>=1.24
+flask>=3.0
+pillow>=10.0

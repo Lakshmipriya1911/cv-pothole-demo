@@ -1,0 +1,9 @@
+# Core (required, used by classical CV detector, web app, video CLI - all tested)
+opencv-python>=4.8
+numpy>=1.24
+flask>=3.0
+pillow>=10.0
+
+# Optional: --detector yolo (matches the approach used in the published paper)
+ultralytics>=8.1
+torch>=2.1
